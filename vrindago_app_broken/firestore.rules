@@ -1,0 +1,72 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Users collection
+    match /users/{userId} {
+      allow read, update, delete: if request.auth.uid == userId;
+      allow create: if request.auth.uid == request.resource.data.id;
+    }
+
+    // Temples collection (public read, admin write)
+    match /temples/{templeId} {
+      allow read: if request.auth != null;
+      allow write: if request.auth.token.admin == true;
+    }
+
+    // Rooms collection (public read, admin write)
+    match /rooms/{roomId} {
+      allow read: if request.auth != null;
+      allow write: if request.auth.token.admin == true;
+    }
+
+    // Restaurants collection (public read, admin write)
+    match /restaurants/{restaurantId} {
+      allow read: if request.auth != null;
+      allow write: if request.auth.token.admin == true;
+    }
+
+    // Services collection (public read, admin write)
+    match /services/{serviceId} {
+      allow read: if request.auth != null;
+      allow write: if request.auth.token.admin == true;
+    }
+
+    // Utilities collection (public read, admin write)
+    match /utilities/{utilityId} {
+      allow read: if request.auth != null;
+      allow write: if request.auth.token.admin == true;
+    }
+
+    // Reviews collection
+    match /reviews/{reviewId} {
+      allow read: if request.auth != null;
+      allow create: if request.auth != null && request.resource.data.userId == request.auth.uid;
+      allow update, delete: if request.auth.uid == resource.data.userId || request.auth.token.admin == true;
+    }
+
+    // Scam Alerts collection
+    match /scamAlerts/{alertId} {
+      allow read: if request.auth != null;
+      allow create: if request.auth != null;
+      allow update, delete: if request.auth.token.admin == true;
+    }
+
+    // Devotional Content (public read, admin write)
+    match /devotionalContent/{contentId} {
+      allow read: if request.auth != null;
+      allow write: if request.auth.token.admin == true;
+    }
+
+    // Events (public read, admin write)
+    match /events/{eventId} {
+      allow read: if request.auth != null;
+      allow write: if request.auth.token.admin == true;
+    }
+
+    // Bookings
+    match /bookings/{bookingId} {
+      allow read, write: if request.auth.uid == resource.data.userId || request.auth.token.admin == true;
+      allow create: if request.auth != null && request.resource.data.userId == request.auth.uid;
+    }
+  }
+}

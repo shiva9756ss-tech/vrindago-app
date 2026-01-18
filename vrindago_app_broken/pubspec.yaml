@@ -1,0 +1,74 @@
+name: vrindago_app
+description: A spiritual travel companion app for Vrindavan
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Firebase
+  firebase_core: ^2.24.0
+  firebase_auth: ^4.15.0
+  cloud_firestore: ^4.14.0
+  firebase_storage: ^11.6.0
+  firebase_messaging: ^14.7.0
+  firebase_analytics: ^10.7.0
+  firebase_crashlytics: ^3.4.0
+  
+  # State Management
+  get: ^4.6.6
+  get_it: ^7.6.0
+  
+  # HTTP & Networking
+  dio: ^5.3.1
+  
+  # UI & Theme
+  google_fonts: ^6.1.0
+  cached_network_image: ^3.3.0
+  
+  # Maps & Location
+  google_maps_flutter: ^2.5.0
+  geolocator: ^9.0.2
+  
+  # Video & Media
+  youtube_player_flutter: ^8.1.2
+  video_player: ^2.8.1
+  image_picker: ^1.0.4
+  
+  # Local Storage
+  shared_preferences: ^2.2.2
+  sqflite: ^2.3.0
+  
+  # Utilities
+  intl: ^0.19.0
+  connectivity_plus: ^5.0.1
+  uuid: ^4.0.0
+  logger: ^2.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  build_runner: ^2.4.6
+  freezed: ^2.4.1
+  json_serializable: ^6.7.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/logos/
+    - assets/images/
+    - assets/icons/
+  
+  fonts:
+    - family: GoogleSans
+      fonts:
+        - asset: assets/fonts/GoogleSans-Regular.ttf
+        - asset: assets/fonts/GoogleSans-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/GoogleSans-Medium.ttf
+          weight: 500

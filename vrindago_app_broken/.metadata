@@ -1,0 +1,34 @@
+{
+  "project": "vrindago-app",
+  "guideVersion": "0.50.0",
+  "definitions": [
+    {
+      "hosted": {
+        "name": "firebase_core",
+        "url": "https://pub.dartlang.org"
+      },
+      "version": "2.24.0"
+    },
+    {
+      "hosted": {
+        "name": "firebase_auth",
+        "url": "https://pub.dartlang.org"
+      },
+      "version": "4.15.0"
+    },
+    {
+      "hosted": {
+        "name": "cloud_firestore",
+        "url": "https://pub.dartlang.org"
+      },
+      "version": "4.14.0"
+    },
+    {
+      "hosted": {
+        "name": "get",
+        "url": "https://pub.dartlang.org"
+      },
+      "version": "4.6.6"
+    }
+  ]
+}

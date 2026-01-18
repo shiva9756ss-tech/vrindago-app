@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "632905166766",
+    "project_id": "vrindago-project",
+    "storage_bucket": "vrindago-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:632905166766:android:c0f507d4fcdd8c5863a23f",
+        "android_client_info": {
+          "package_name": "com.vrindago.ap"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCExizIFvGCcrNsfrzDsB8r7WWeIxXmaM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
